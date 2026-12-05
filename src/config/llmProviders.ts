@@ -46,6 +46,7 @@ export const PROVIDER_OPTIONS: LLMProviderOption[] = [
       "google/gemini-3.6-flash",
       "google/gemini-3.7-flash",
       "google/gemini-3.8-flash",
+      "google/gemini-4-hydrogen",
       "cohere/command-a",
       "cohere/command-a-03-2025"
     ],
@@ -70,20 +71,20 @@ export const PROVIDER_OPTIONS: LLMProviderOption[] = [
   //   directBaseUrl: "https://generativelanguage.googleapis.com/v1beta",
   //   requiresKey: false
   // },
-  {
-    id: "ollama",
-    name: "Ollama",
-    tagline: "Ollama Cloud API (https://ollama.com/v1)",
-    defaultModel: "gpt-oss:20b",
-    models: [
-      "gpt-oss:20b",
-      "gemma4:31b",
-      "nemotron-3-nano:30b-cloud"
-    ],
-    defaultBaseUrl: "https://ollama.nclong87.workers.dev/v1",
-    directBaseUrl: "https://ollama.com/v1",
-    requiresKey: false
-  },
+  // {
+  //   id: "ollama",
+  //   name: "Ollama",
+  //   tagline: "Ollama Cloud API (https://ollama.com/v1)",
+  //   defaultModel: "gpt-oss:20b",
+  //   models: [
+  //     "gpt-oss:20b",
+  //     "gemma4:31b",
+  //     "nemotron-3-nano:30b-cloud"
+  //   ],
+  //   defaultBaseUrl: "https://ollama.nclong87.workers.dev/v1",
+  //   directBaseUrl: "https://ollama.com/v1",
+  //   requiresKey: false
+  // },
   {
     id: "9flare",
     name: "9Flare",
