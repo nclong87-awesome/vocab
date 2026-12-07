@@ -46,7 +46,6 @@ export const PROVIDER_OPTIONS: LLMProviderOption[] = [
       "google/gemini-3.6-flash",
       "google/gemini-3.7-flash",
       "google/gemini-3.8-flash",
-      "google/gemini-4-hydrogen",
       "cohere/command-a",
       "cohere/command-a-03-2025"
     ],
